@@ -5,6 +5,6 @@ Welcome to the SatouSyota wiki!
 
 # 制約
 
-- AndroidSDK　28準拠
+- AndroidSDK　27準拠
 - Expressoが使えるAndroidStudioのVersionを利用すること
-- AndroidStudioを日本語化しないこと
+- AndroidStudioを日本語化しないこと(Expresso Test Recoderが使えなくなる)
